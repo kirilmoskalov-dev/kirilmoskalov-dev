@@ -7,13 +7,11 @@ Software Developer | Web Development & Artificial Intelligence
 <p align="center">
 Creator of ExploreWorld · Building Digital Experiences
 </p>
-
 <p align="center">
-  <p align="center">
   <a href="https://kirilmoskalov-dev.github.io/developer-portfolio/"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
-  <a href="https://kirilmoskalov-dev.github.io/ExploreWorld-Public/"><img src="https://img.shields.io/badge/ExploreWorld2EA44Fstyle=forthebadge&logo=googleearth&logoColor=white"alt="ExploreWorld"></a>
+  <a href="https://kirilmoskalov-dev.github.io/ExploreWorld-Public/"><img src="https://img.shields.io/badge/ExploreWorld-2EA44F?style=for-the-badge&logo=googleearth&logoColor=white" alt="ExploreWorld"></a>
 </p>
-</p>
+
 
 ---
 
