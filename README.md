@@ -36,7 +36,7 @@ and problem-solving skills.
 
 ## Featured Projects
 
-### ExploreWorld
+### ExploreWorld Public beta 1.0
 A multilingual travel platform designed to help users
 discover cities and explore destinations worldwide.
 
