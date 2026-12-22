@@ -7,11 +7,11 @@ Software Developer | Web Development & Artificial Intelligence
 <p align="center">
 Creator of ExploreWorld · Building Digital Experiences
 </p>
+
 <p align="center">
   <a href="https://kirilmoskalov-dev.github.io/developer-portfolio/"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
   <a href="https://kirilmoskalov-dev.github.io/ExploreWorld-Public/"><img src="https://img.shields.io/badge/ExploreWorld-2EA44F?style=for-the-badge&logo=googleearth&logoColor=white" alt="ExploreWorld"></a>
 </p>
-
 
 ---
 
@@ -34,9 +34,15 @@ technologies, artificial intelligence, and creative
 software development to build meaningful digital
 experiences.
 
+My development philosophy is focused on building
+reliable, secure, maintainable, and thoroughly tested
+software while continuously strengthening my
+understanding of the technologies I use.
+
 - 🌍 Creator of ExploreWorld
 - 🚀 Released my first public web project on December 20, 2026
-- 🤖 Developing Zubastik AI
+- 🛠️ Developing ExploreWorld Public Beta 1.1
+- 🤖 Building Zubastik AI v0.3
 - 📚 Continuously improving my programming skills
 - 🇳🇱 Based in the Netherlands
 
@@ -70,6 +76,9 @@ experiences.
 
 ### ExploreWorld — Public Beta 1.0
 
+![Released](https://img.shields.io/badge/Status-Released-2EA44F?style=flat-square)
+![Version](https://img.shields.io/badge/Version-Public_Beta_1.0-blue?style=flat-square)
+
 ExploreWorld is a multilingual travel platform designed
 to help users discover cities, explore attractions,
 and plan their journeys around the world.
@@ -81,7 +90,8 @@ and plan their journeys around the world.
 | Cities | 65 |
 | Attractions | 393 |
 | Supported languages | 4 |
-| Release | Public Beta 1.0 |
+| Current public release | Public Beta 1.0 |
+| Upcoming update | Public Beta 1.1 |
 | Development | Active |
 
 **Key Features**
@@ -111,13 +121,53 @@ development.
 
 ## 🤖 Current Development
 
-### Zubastik AI
+### 🌍 ExploreWorld — Public Beta 1.1
 
-An AI-powered assistant currently being developed
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Version](https://img.shields.io/badge/Version-Public_Beta_1.1-blue?style=flat-square)
+
+The next update to ExploreWorld focuses on improving
+software reliability, security, data management,
+and long-term maintainability.
+
+Rather than simply adding new features, this update
+prioritizes strengthening the existing architecture
+and improving the quality of the codebase.
+
+**Development focus:**
+
+- Centralized Storage Engine
+- Data validation and error handling
+- JavaScript module integration
+- Software architecture improvements
+- Code refactoring and maintainability
+- Security improvements
+- Automated testing
+- Regression testing
+
+**Development milestones:**
+
+| Storage Engine Testing | Result |
+| --- | --- |
+| Tests passed | 98/98 |
+| Expected warnings | 33 |
+| Errors | 0 |
+
+The Storage Engine has successfully passed its isolated
+test suite. Integration and further testing are ongoing.
+
+**Status:** In Development
+
+### 🐊 Zubastik AI — v0.3
+
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.3-blue?style=flat-square)
+
+Zubastik AI is a local AI assistant being developed
 for the ExploreWorld ecosystem.
 
-The project focuses on integrating local language
-models, travel-related knowledge, and multilingual
+The project focuses on combining local language models,
+structured travel knowledge, and multilingual
 conversational capabilities.
 
 **Development focus:**
@@ -126,16 +176,27 @@ conversational capabilities.
 - Local language models through Ollama
 - Qwen model integration
 - Retrieval-Augmented Generation (RAG)
+- Conversation memory and context management
 - Multilingual conversations
-- Travel recommendations
+- City and attraction search
+- Travel-related knowledge retrieval
+- Input validation and error handling
 - AI integration with web applications
 
-**Status:** In Development
+**Technologies:** Python, Ollama, Qwen, RAG
 
-### ExploreWorld Developer Studio
+**Status:** Prototype Development
+
+### ⚙️ ExploreWorld Developer Studio
+
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
 
 An internal development tool designed to automate
 and simplify content creation for ExploreWorld.
+
+The project aims to improve development workflows
+while maintaining content quality, consistency,
+and developer control.
 
 **Development goals:**
 
@@ -143,6 +204,7 @@ and simplify content creation for ExploreWorld.
 - Attraction content generation
 - Multilingual content processing
 - Content validation
+- Structured data management
 - Development workflow automation
 
 **Status:** In Development
@@ -153,6 +215,8 @@ and simplify content creation for ExploreWorld.
 
 ### 🪐 Beyond Earth
 
+![Status](https://img.shields.io/badge/Status-Concept-purple?style=flat-square)
+
 A planned interactive 3D web experience focused
 on space exploration, astronomy, planets, and
 educational simulations.
@@ -160,6 +224,8 @@ educational simulations.
 **Status:** Concept & Planning
 
 ### 🎮 UNITED EARTH 2087: THE FALL
+
+![Status](https://img.shields.io/badge/Status-Story_Development-purple?style=flat-square)
 
 A planned first-person, story-driven RPG set
 in a fictional post-collapse world.
@@ -180,7 +246,30 @@ meaningful player choices.
 - Artificial intelligence integration
 - Software architecture
 - API development
-- Software testing and security
+- Automated software testing
+- Secure software development
+- Code refactoring and maintainability
+
+---
+
+## 🧩 Development Philosophy
+
+I believe that software development is not just
+about writing code or adding new features.
+
+It's about understanding problems, designing
+maintainable solutions, testing functionality,
+and continuously improving the quality of a product.
+
+**My core development principles:**
+
+- Quality over quantity
+- Security first
+- Understand the code I write
+- Test before releasing
+- Build maintainable software
+- Use AI as a development and learning tool
+- Learn from mistakes and improve continuously
 
 ---
 
