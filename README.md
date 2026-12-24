@@ -9,6 +9,10 @@ Creator of ExploreWorld · Building Digital Experiences
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Open_to_Work-2EA44F?style=for-the-badge" alt="Open to Work">
+</p>
+
+<p align="center">
   <a href="https://kirilmoskalov-dev.github.io/developer-portfolio/"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
   <a href="https://kirilmoskalov-dev.github.io/ExploreWorld-Public/"><img src="https://img.shields.io/badge/ExploreWorld-2EA44F?style=for-the-badge&logo=googleearth&logoColor=white" alt="ExploreWorld"></a>
 </p>
@@ -34,16 +38,21 @@ technologies, artificial intelligence, and creative
 software development to build meaningful digital
 experiences.
 
-My development philosophy is focused on building
-reliable, secure, maintainable, and thoroughly tested
-software while continuously strengthening my
-understanding of the technologies I use.
+My development philosophy focuses on security,
+performance, reliability, maintainability, and
+understanding the technologies I work with.
+
+I'm currently seeking entry-level software development
+opportunities where I can contribute to real projects,
+collaborate with experienced developers, and continue
+growing professionally.
 
 - 🌍 Creator of ExploreWorld
 - 🚀 Released my first public web project on December 20, 2026
 - 🛠️ Developing ExploreWorld Public Beta 1.1
 - 🤖 Building Zubastik AI v0.3
 - 📚 Continuously improving my programming skills
+- 💼 Actively seeking software development opportunities
 - 🇳🇱 Based in the Netherlands
 
 ---
@@ -94,6 +103,13 @@ and plan their journeys around the world.
 | Upcoming update | Public Beta 1.1 |
 | Development | Active |
 
+**Supported Languages**
+
+- English (EN)
+- Dutch (NL)
+- Ukrainian (UK)
+- Russian (RU)
+
 **Key Features**
 
 - Interactive world map
@@ -125,46 +141,176 @@ development.
 
 ![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-Public_Beta_1.1-blue?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Security_%26_Performance-2EA44F?style=flat-square)
 
-The next update to ExploreWorld focuses on improving
-software reliability, security, data management,
-and long-term maintainability.
+ExploreWorld Public Beta 1.1 is a major architectural
+and usability update focused on security, performance,
+reliability, accessibility, and long-term maintainability.
 
 Rather than simply adding new features, this update
-prioritizes strengthening the existing architecture
-and improving the quality of the codebase.
+prioritizes strengthening the existing architecture,
+improving data management, and optimizing the user
+experience across devices.
 
-**Development focus:**
+#### 🛡️ Storage & Security
+
+Development focus:
 
 - Centralized Storage Engine
 - Data validation and error handling
 - JavaScript module integration
-- Software architecture improvements
-- Code refactoring and maintainability
-- Security improvements
+- Storage security improvements
 - Automated testing
 - Regression testing
+- Code refactoring and maintainability
 
-**Development milestones:**
+**Storage Engine Testing Milestone**
 
-| Storage Engine Testing | Result |
+| Test Results | Result |
 | --- | --- |
 | Tests passed | 98/98 |
 | Expected warnings | 33 |
 | Errors | 0 |
 
 The Storage Engine has successfully passed its isolated
-test suite. Integration and further testing are ongoing.
+test suite. Further integration and security testing
+remain part of the development process.
+
+#### 🌐 City Translation Engine 2.0
+
+A Python-powered data processing system designed
+to improve multilingual content organization,
+validation, and loading efficiency.
+
+**Current validation results:**
+
+| Content Validation | Result |
+| --- | --- |
+| Cities checked | 65 |
+| City translation records | 195 |
+| Attraction translation records | 1,179 |
+| Remaining validation errors | 0 |
+
+**Upcoming development steps:**
+
+- Python code refactoring
+- Translation ID consistency checks
+- Structured data export
+- Dynamic translation loading
+- Website integration
+- Performance benchmarking
 
 **Status:** In Development
+
+#### ✈️ Travel Planner 2.0
+
+A planned upgrade to the existing Travel Planner,
+designed to provide more useful travel planning
+resources and direct links to external providers.
+
+**Development goals:**
+
+- Direct flight booking links
+- Direct hotel booking links
+- Attraction ticket links
+- Official travel provider integration
+- Secure external navigation
+- Multilingual support
+
+ExploreWorld will remain a travel discovery and
+planning platform without processing payments
+or managing reservations directly.
+
+**Status:** Planned
+
+#### 🗺️ ExploreWorld Map 2.0
+
+A planned redesign of the interactive map experience,
+focused on usability, navigation, and responsive design.
+
+**Development goals:**
+
+- Improved map interface
+- Mobile-friendly navigation
+- Redesigned city information cards
+- Interactive city filters
+- Visited and dream destination markers
+- Multilingual map experience
+
+**Status:** Planned
+
+#### ⚙️ Settings 2.0
+
+A planned centralized settings system designed to
+give users greater control over their experience.
+
+**Adaptive Performance Engine**
+
+- Auto Performance Mode
+- Full Performance Mode
+- Lite Performance Mode
+- Animation controls
+- Decorative effect controls
+- Static image options
+- Device-aware performance optimization
+
+**Theme System**
+
+- Light Mode
+- Dark Mode
+- System Mode
+- Persistent user preferences
+- Consistent styling across pages
+
+**Offline Support**
+
+- Planned offline functionality
+- Improved access to supported content
+- Offline architecture and scope to be determined
+
+**Status:** Planned
+
+#### 🧪 Quality Assurance
+
+Before the public release of Beta 1.1, development
+will focus on:
+
+- Functional testing
+- Regression testing
+- Cross-device compatibility
+- Multilingual content verification
+- Performance benchmarking
+- Security testing
+- Documentation improvements
+
+#### 📋 Public Beta 1.1 Roadmap
+
+| Module | Status |
+| --- | --- |
+| Storage Engine | Isolated Tests Passed |
+| Storage Security | In Development |
+| City Translation Engine 2.0 | In Development |
+| Travel Planner 2.0 | Planned |
+| ExploreWorld Map 2.0 | Planned |
+| Settings 2.0 | Planned |
+| Adaptive Performance Engine | Planned |
+| Light / Dark / System Mode | Planned |
+| Offline Support | Planned |
+| Final Quality Assurance | Planned |
+| Public Beta 1.1 Release | Upcoming |
+
+**Overall Status:** Active Development
+
+---
 
 ### 🐊 Zubastik AI — v0.3
 
 ![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-0.3-blue?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Local_AI-purple?style=flat-square)
 
-Zubastik AI is a local AI assistant being developed
-for the ExploreWorld ecosystem.
+Zubastik AI is a locally powered AI assistant being
+developed for the ExploreWorld ecosystem.
 
 The project focuses on combining local language models,
 structured travel knowledge, and multilingual
@@ -183,9 +329,26 @@ conversational capabilities.
 - Input validation and error handling
 - AI integration with web applications
 
+#### Planned Data Architecture Improvements
+
+Future development will focus on improving how
+structured travel knowledge is organized, validated,
+processed, and retrieved.
+
+**Development goals:**
+
+- Python architecture refactoring
+- Structured knowledge management
+- Data consistency and validation
+- Improved knowledge retrieval
+- Modular and maintainable architecture
+- Separation of public AI and internal developer tools
+
 **Technologies:** Python, Ollama, Qwen, RAG
 
 **Status:** Prototype Development
+
+---
 
 ### ⚙️ ExploreWorld Developer Studio
 
@@ -196,7 +359,7 @@ and simplify content creation for ExploreWorld.
 
 The project aims to improve development workflows
 while maintaining content quality, consistency,
-and developer control.
+security, and developer control.
 
 **Development goals:**
 
@@ -207,7 +370,34 @@ and developer control.
 - Structured data management
 - Development workflow automation
 
+Internal development tools are designed to remain
+separate from the public Zubastik AI assistant.
+
 **Status:** In Development
+
+### 🔍 Content Integrity Engine
+
+![Status](https://img.shields.io/badge/Status-Planned-purple?style=flat-square)
+
+A planned content validation and quality assurance
+system for the ExploreWorld ecosystem.
+
+**Planned modules:**
+
+- Translation Validator
+- Flag Manager
+- Passport Validator
+- City Data Validator
+- Automatic Fix Generator
+- Developer Approval System
+
+The system is intended to identify inconsistencies
+and generate proposed corrections for developer review.
+
+Automated corrections will require explicit developer
+approval before being applied.
+
+**Status:** Concept & Planning
 
 ---
 
@@ -248,6 +438,8 @@ meaningful player choices.
 - API development
 - Automated software testing
 - Secure software development
+- Data validation and processing
+- Web performance optimization
 - Code refactoring and maintainability
 
 ---
@@ -258,18 +450,21 @@ I believe that software development is not just
 about writing code or adding new features.
 
 It's about understanding problems, designing
-maintainable solutions, testing functionality,
-and continuously improving the quality of a product.
+maintainable solutions, protecting user data,
+testing functionality, and continuously improving
+the quality of a product.
 
 **My core development principles:**
 
-- Quality over quantity
-- Security first
-- Understand the code I write
-- Test before releasing
-- Build maintainable software
-- Use AI as a development and learning tool
-- Learn from mistakes and improve continuously
+- 🛡️ Security First
+- 🎯 Quality Over Quantity
+- ⚡ Performance Matters
+- 🧠 Understand Your Code
+- 🧪 Test Before Releasing
+- 🏗️ Build Maintainable Software
+- 🤖 Use AI as a Development and Learning Tool
+- 📚 Never Stop Learning
+- 🇺🇸 NEVER GIVE UP
 
 ---
 
@@ -289,23 +484,63 @@ and continuously improving the quality of a product.
 
 ---
 
+## 💼 Open to Work
+
+![Status](https://img.shields.io/badge/Status-Actively_Seeking_Opportunities-2EA44F?style=for-the-badge)
+
+I'm actively looking for opportunities to begin my
+professional career in software development.
+
+I'm interested in joining a technology company where
+I can contribute to real-world projects, collaborate
+with experienced engineers, and continue developing
+my technical and professional skills.
+
+**Positions of Interest:**
+
+- Junior Software Developer
+- Junior Front-End Developer
+- Junior Web Developer
+- Entry-Level Software Developer
+- Software Development Intern
+
+**Areas of Interest:**
+
+- Web application development
+- JavaScript and TypeScript development
+- Python development
+- AI integration
+- Software testing and quality assurance
+- International technology projects
+
+**Work Preferences:**
+
+- Remote opportunities
+- Hybrid opportunities
+- Netherlands-based technology companies
+- International technology companies
+
+I'm open to connecting with recruiters, engineering
+teams, and companies offering opportunities for
+early-career developers.
+
+[View My Developer Portfolio](https://kirilmoskalov-dev.github.io/developer-portfolio/)
+
+---
+
 ## 🎯 Career Goals
 
 My goal is to grow into a versatile Software Developer
 capable of building reliable web applications,
 AI-powered systems, and interactive digital products.
 
+I aim to gain professional experience, contribute to
+meaningful software projects, and continuously improve
+my engineering and problem-solving skills.
+
 I'm working toward opportunities in international
 technology companies while continuing to develop
 my own software projects.
-
-I'm interested in:
-
-- Software development internships
-- Junior Software Developer opportunities
-- Web and AI development
-- International technology projects
-- Continuous professional growth
 
 My long-term goal is to live and work in the United States.
 
