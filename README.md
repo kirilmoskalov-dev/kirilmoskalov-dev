@@ -50,6 +50,7 @@ growing professionally.
 - 🌍 Creator of ExploreWorld
 - 🚀 Released my first public web project on December 20, 2026
 - 🛠️ Developing ExploreWorld Public Beta 1.1
+- 🎄 Preparing ExploreWorld Holiday Edition 2026–2027
 - 🤖 Building Zubastik AI v0.3
 - 📚 Continuously improving my programming skills
 - 💼 Actively seeking software development opportunities
@@ -71,7 +72,7 @@ growing professionally.
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-Knowledge_Retrieval-6C63FF?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge)
 
 ### Development Tools
 
@@ -85,8 +86,8 @@ growing professionally.
 
 ### ExploreWorld — Public Beta 1.0
 
-![Released](https://img.shields.io/badge/Status-Released-2EA44F?style=flat-square)
-![Version](https://img.shields.io/badge/Version-Public_Beta_1.0-blue?style=flat-square)
+![Released](https://img.shields.io/badge/Released-2EA44F?style=flat-square)
+![Version](https://img.shields.io/badge/Public_Beta_1.0-0078D4?style=flat-square)
 
 ExploreWorld is a multilingual travel platform designed
 to help users discover cities, explore attractions,
@@ -139,9 +140,9 @@ development.
 
 ### 🌍 ExploreWorld — Public Beta 1.1
 
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
-![Version](https://img.shields.io/badge/Version-Public_Beta_1.1-blue?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Security_%26_Performance-2EA44F?style=flat-square)
+![Development](https://img.shields.io/badge/In_Development-F97316?style=flat-square)
+![Version](https://img.shields.io/badge/Public_Beta_1.1-0078D4?style=flat-square)
+![Focus](https://img.shields.io/badge/Security_%26_Performance-2EA44F?style=flat-square)
 
 ExploreWorld Public Beta 1.1 is a major architectural
 and usability update focused on security, performance,
@@ -152,9 +153,38 @@ prioritizes strengthening the existing architecture,
 improving data management, and optimizing the user
 experience across devices.
 
+#### 🎄 Holiday Edition 2026–2027
+
+![Holiday Edition](https://img.shields.io/badge/Holiday_Edition_2026--2027-B91C1C?style=flat-square)
+![Development](https://img.shields.io/badge/Seasonal_Update-166534?style=flat-square)
+
+ExploreWorld's first seasonal update celebrates
+the holiday season and the arrival of 2027.
+
+The Holiday Edition aims to combine festive visual
+experiences, interactive features, responsive design,
+and performance-conscious development.
+
+**Holiday Edition Features:**
+
+- Adaptive snowfall effects
+- Festive visual atmosphere
+- Responsive seasonal effects across devices
+- Live countdown to New Year 2027
+- Automatic New Year's greeting
+- Settings Center 1.0
+- User-controlled seasonal effects
+- Multilingual holiday content (EN, NL, UK, RU)
+
+The seasonal experience is designed to provide
+a festive atmosphere while respecting user preferences
+and device performance.
+
+**Status:** In Development & Testing
+
 #### 🛡️ Storage & Security
 
-Development focus:
+**Development focus:**
 
 - Centralized Storage Engine
 - Data validation and error handling
@@ -213,7 +243,7 @@ resources and direct links to external providers.
 - Direct flight booking links
 - Direct hotel booking links
 - Attraction ticket links
-- Official travel provider integration
+- Links to official travel providers
 - Secure external navigation
 - Multilingual support
 
@@ -230,9 +260,9 @@ focused on usability, navigation, and responsive design.
 
 **Development goals:**
 
-- Improved map interface
+- Redesigned map interface
 - Mobile-friendly navigation
-- Redesigned city information cards
+- Improved city information cards
 - Interactive city filters
 - Visited and dream destination markers
 - Multilingual map experience
@@ -251,6 +281,7 @@ give users greater control over their experience.
 - Lite Performance Mode
 - Animation controls
 - Decorative effect controls
+- Snowfall controls
 - Static image options
 - Device-aware performance optimization
 
@@ -261,6 +292,8 @@ give users greater control over their experience.
 - System Mode
 - Persistent user preferences
 - Consistent styling across pages
+- ExploreWorld's signature green accent
+- Theme initialization without unwanted visual flashes
 
 **Offline Support**
 
@@ -287,6 +320,7 @@ will focus on:
 
 | Module | Status |
 | --- | --- |
+| Holiday Edition 2026–2027 | In Development & Testing |
 | Storage Engine | Isolated Tests Passed |
 | Storage Security | In Development |
 | City Translation Engine 2.0 | In Development |
@@ -305,9 +339,9 @@ will focus on:
 
 ### 🐊 Zubastik AI — v0.3
 
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
-![Version](https://img.shields.io/badge/Version-0.3-blue?style=flat-square)
-![Architecture](https://img.shields.io/badge/Architecture-Local_AI-purple?style=flat-square)
+![Development](https://img.shields.io/badge/In_Development-F97316?style=flat-square)
+![Version](https://img.shields.io/badge/Version_0.3-0078D4?style=flat-square)
+![Architecture](https://img.shields.io/badge/Local_AI-8957E5?style=flat-square)
 
 Zubastik AI is a locally powered AI assistant being
 developed for the ExploreWorld ecosystem.
@@ -352,7 +386,8 @@ processed, and retrieved.
 
 ### ⚙️ ExploreWorld Developer Studio
 
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Development](https://img.shields.io/badge/In_Development-F97316?style=flat-square)
+![Architecture](https://img.shields.io/badge/Internal_Developer_Tool-8957E5?style=flat-square)
 
 An internal development tool designed to automate
 and simplify content creation for ExploreWorld.
@@ -377,7 +412,7 @@ separate from the public Zubastik AI assistant.
 
 ### 🔍 Content Integrity Engine
 
-![Status](https://img.shields.io/badge/Status-Planned-purple?style=flat-square)
+![Planned](https://img.shields.io/badge/Planned-8957E5?style=flat-square)
 
 A planned content validation and quality assurance
 system for the ExploreWorld ecosystem.
@@ -405,7 +440,8 @@ approval before being applied.
 
 ### 🪐 Beyond Earth
 
-![Status](https://img.shields.io/badge/Status-Concept-purple?style=flat-square)
+![Concept](https://img.shields.io/badge/Concept-8957E5?style=flat-square)
+![Technology](https://img.shields.io/badge/Interactive_3D-0078D4?style=flat-square)
 
 A planned interactive 3D web experience focused
 on space exploration, astronomy, planets, and
@@ -415,7 +451,8 @@ educational simulations.
 
 ### 🎮 UNITED EARTH 2087: THE FALL
 
-![Status](https://img.shields.io/badge/Status-Story_Development-purple?style=flat-square)
+![Development](https://img.shields.io/badge/Story_Development-8957E5?style=flat-square)
+![Genre](https://img.shields.io/badge/First_Person_RPG-0078D4?style=flat-square)
 
 A planned first-person, story-driven RPG set
 in a fictional post-collapse world.
@@ -486,7 +523,7 @@ the quality of a product.
 
 ## 💼 Open to Work
 
-![Status](https://img.shields.io/badge/Status-Actively_Seeking_Opportunities-2EA44F?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Actively_Seeking_Opportunities-2EA44F?style=for-the-badge)
 
 I'm actively looking for opportunities to begin my
 professional career in software development.
