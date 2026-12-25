@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi, I'm Kiril Moskalov 👋</h1>
 
 <h3 align="center">
@@ -27,9 +28,9 @@ Creator of ExploreWorld · Building Digital Experiences
 
 ## 👨‍💻 About Me
 
-I'm an aspiring Software Developer based in the Netherlands,
-currently studying ICT and independently building
-web applications and AI-powered solutions.
+I'm an independent software developer and ICT student
+based in the Netherlands, building web applications,
+Python-powered development tools, and AI-powered solutions.
 
 My programming journey began on August 7, 2026,
 with a strong interest in technology, software
@@ -40,9 +41,9 @@ through hands-on experience, continuous learning,
 and real-world personal projects.
 
 I'm particularly interested in combining web
-technologies, artificial intelligence, and creative
-software development to build meaningful digital
-experiences.
+technologies, Python automation, artificial intelligence,
+and creative software development to build meaningful
+digital experiences.
 
 My development philosophy focuses on security,
 performance, reliability, maintainability, and
@@ -56,7 +57,8 @@ growing professionally.
 - 🌍 Creator of ExploreWorld
 - 🚀 Released ExploreWorld Public Beta 1.0 on December 20, 2026
 - 🎄 Released ExploreWorld Public Beta 1.1 on December 25, 2026
-- ⚡ Achieved a Lighthouse Performance score of 95/100
+- ⚡ Achieved a reported Lighthouse Performance score of 95/100
+- 🐍 Building Python-powered development and data processing tools
 - 🛠️ Planning ExploreWorld Public Beta 1.2
 - 🤖 Building Zubastik AI v0.3
 - 🌐 Exploring open-source development
@@ -68,13 +70,17 @@ growing professionally.
 
 ## 🛠️ Tech Stack
 
-### Languages & Web Technologies
+### Programming Languages
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Web Technologies
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
 
 ### AI & Backend Development
 
@@ -88,6 +94,7 @@ growing professionally.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -104,8 +111,9 @@ to help users discover cities, explore attractions,
 and plan their journeys around the world.
 
 The project combines interactive web experiences,
-structured travel content, multilingual architecture,
-and performance-conscious software development.
+Python-powered data processing, structured travel
+content, multilingual architecture, and
+performance-conscious software development.
 
 | Project Overview | Status |
 | --- | --- |
@@ -124,7 +132,7 @@ and performance-conscious software development.
 - 🇺🇸 English (EN)
 - 🇳🇱 Dutch (NL)
 - 🇺🇦 Ukrainian (UK)
-- Russian (RU)
+- 🇷🇺 Russian (RU)
 
 ### Key Features
 
@@ -138,9 +146,25 @@ and performance-conscious software development.
 - Protocol Zero — a hidden interactive storyline
 - Holiday Edition 2026–2027
 
-**Technologies:** HTML, CSS, JavaScript
+### Technologies & Engineering Tools
 
-**Development and data processing:** Python
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
+
+| Technology | Purpose |
+| --- | --- |
+| JavaScript | Application logic and interactive features |
+| Python | Data processing, validation, and development automation |
+| HTML5 | Website structure |
+| CSS3 | Responsive design and visual experiences |
+| JSON | Structured multilingual data |
+| Git | Version control |
+| GitHub | Repository management and collaboration |
+| GitHub Pages | Public website deployment |
+| Lighthouse | Performance and website quality auditing |
 
 <p>
   <a href="https://kirilmoskalov-dev.github.io/ExploreWorld-Public/"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge" alt="Live Demo"></a>
@@ -181,7 +205,7 @@ preparing ExploreWorld for future development.
 
 ### 📊 Release Highlights
 
-| Engineering Milestone | Result |
+| Engineering Milestone | Reported Result |
 | --- | --- |
 | Development chapters completed | 8/8 |
 | Storage Engine isolated tests | 98/98 passed |
@@ -203,15 +227,15 @@ preparing ExploreWorld for future development.
   <img src="https://img.shields.io/badge/SEO_91-2EA44F?style=for-the-badge" alt="SEO 91">
 </p>
 
-| Lighthouse Category | Score |
+| Lighthouse Category | Reported Score |
 | --- | --- |
 | Performance | 95/100 |
 | Accessibility | 89/100 |
 | Best Practices | 96/100 |
 | SEO | 91/100 |
 
-These results represent the reported production
-Lighthouse audit at the time of the Beta 1.1 release.
+These results represent the reported Lighthouse audit
+at the time of the Beta 1.1 release.
 
 Scores may vary depending on device, network conditions,
 browser configuration, and testing environment.
@@ -293,19 +317,62 @@ throughout future development.
 
 ---
 
+### 🐍 Python Engineering & Development Automation
+
+![Python](https://img.shields.io/badge/Python_Engineering-3776AB?style=flat-square&logo=python&logoColor=white)
+![Automation](https://img.shields.io/badge/Development_Automation-8957E5?style=flat-square)
+![Validation](https://img.shields.io/badge/Data_Validation-2EA44F?style=flat-square)
+
+Python plays an important role in the development
+and maintenance of ExploreWorld.
+
+In addition to client-side web development, the project
+uses Python-powered tools to process structured data,
+validate multilingual content, and support development
+workflows.
+
+**Python engineering applications:**
+
+- Development automation
+- Multilingual data processing
+- Translation validation
+- Structured data management
+- Content consistency checks
+- Data processing workflows
+- City Translation Engine 2.0
+
+Python-based development tools support the public
+web application while remaining separate from its
+client-side runtime.
+
+This approach allows ExploreWorld to combine
+interactive web technologies with Python-powered
+engineering and data processing workflows.
+
+---
+
 ### 🌐 City Translation Engine 2.0
+
+![Python](https://img.shields.io/badge/Python_Powered-3776AB?style=flat-square&logo=python&logoColor=white)
+![Validation](https://img.shields.io/badge/Content_Validation-2EA44F?style=flat-square)
 
 A Python-powered data processing system designed
 to improve multilingual content organization,
 validation, and loading efficiency.
+
+The system focuses on maintaining structured,
+consistent, and reliable multilingual content
+across the ExploreWorld ecosystem.
 
 #### Content Validation Milestone
 
 | Content Validation | Result |
 | --- | --- |
 | Cities checked | 65 |
+| Supported languages | 4 |
 | City translation records | 195 |
 | Attraction translation records | 1,179 |
+| Total translation records checked | 1,374 |
 | Remaining validation errors | 0 |
 
 **Engineering focus:**
@@ -314,6 +381,7 @@ validation, and loading efficiency.
 - Translation ID consistency
 - Structured multilingual data
 - Content validation
+- Data consistency verification
 - Translation loading architecture
 - Performance and maintainability
 
@@ -343,11 +411,12 @@ website discoverability, and technical quality.
 
 ### 🧪 Quality Assurance
 
-| Quality Assurance Milestone | Result |
+| Quality Assurance Milestone | Reported Result |
 | --- | --- |
 | Development chapters | 8/8 completed |
 | Storage Engine isolated tests | 98/98 passed |
 | Final functional tests | 9/9 passed |
+| Translation validation errors | 0 |
 | Lighthouse audit | Completed |
 | GitHub Pages deployment | Completed |
 | Public Beta 1.1 | Released |
@@ -533,6 +602,13 @@ The project focuses on combining local language models,
 structured travel knowledge, and multilingual
 conversational capabilities.
 
+### Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge)
+
 **Development focus:**
 
 - Python-based AI architecture
@@ -561,8 +637,6 @@ processed, and retrieved.
 - Modular and maintainable architecture
 - Separation of public AI and internal developer tools
 
-**Technologies:** Python, Ollama, Qwen, RAG
-
 **Status:** Prototype Development
 
 ---
@@ -571,6 +645,7 @@ processed, and retrieved.
 
 ![Development](https://img.shields.io/badge/In_Development-F97316?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Internal_Developer_Tool-8957E5?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 An internal development tool designed to automate
 and simplify content creation for ExploreWorld.
@@ -581,6 +656,7 @@ security, and developer control.
 
 **Development goals:**
 
+- Python-powered development automation
 - AI-assisted city content generation
 - Attraction content generation
 - Multilingual content processing
@@ -634,18 +710,18 @@ codebases, collaborating with developers, understanding
 project architecture, and contributing meaningful
 improvements to public software projects.
 
-**Areas of interest:**
+### Areas of Interest
 
 - JavaScript and TypeScript projects
+- Python applications
 - Web development
 - Developer tools
-- Python applications
 - Documentation improvements
 - Bug fixes
 - Automated testing
 - Accessibility and performance improvements
 
-**Learning objectives:**
+### Learning Objectives
 
 - Reading and understanding existing codebases
 - Following project contribution guidelines
@@ -654,6 +730,14 @@ improvements to public software projects.
 - Participating in Code Reviews
 - Testing proposed changes
 - Collaborating with the developer community
+
+### Contribution Goals
+
+- Complete my first open-source contribution
+- Submit my first Pull Request to an external project
+- Participate in professional Code Review
+- Contribute meaningful bug fixes and improvements
+- Build professional connections within the developer community
 
 I believe that meaningful contributions should
 prioritize quality, understanding, and respect
@@ -719,11 +803,12 @@ meaningful player choices.
 | August 7, 2026 | Started my programming journey |
 | December 20, 2026 | Released ExploreWorld Public Beta 1.0 |
 | December 2026 | Storage Engine passed 98/98 isolated tests |
+| December 2026 | Developed Python-powered multilingual data processing tools |
 | December 2026 | Validated 195 city translation records |
 | December 2026 | Validated 1,179 attraction translation records |
 | December 25, 2026 | Released ExploreWorld Public Beta 1.1 |
 | December 25, 2026 | Released the first ExploreWorld Holiday Edition |
-| December 25, 2026 | Achieved a Lighthouse Performance score of 95/100 |
+| December 25, 2026 | Achieved a reported Lighthouse Performance score of 95/100 |
 
 Every milestone represents another step in my
 software development journey.
@@ -732,20 +817,41 @@ software development journey.
 
 ## 📚 Currently Learning
 
+### Software Development
+
 - Advanced JavaScript
 - TypeScript
 - Python backend development
-- Artificial intelligence integration
 - Software architecture
 - API development
+- Code refactoring and maintainability
+
+### Python Engineering
+
+- Development automation
+- Structured data processing
+- Data validation
+- Modular Python architecture
+- Backend development
+- AI integration
+
+### Software Quality
+
 - Automated software testing
 - Secure software development
-- Data validation and processing
+- Regression testing
 - Web performance optimization
-- Code refactoring and maintainability
+- Accessibility
+- Technical SEO
+
+### Professional Development
+
 - Open-source development
 - Git collaboration workflows
+- Pull Requests
+- Code Review
 - Technical English
+- Professional software development practices
 
 ---
 
@@ -767,6 +873,7 @@ the quality of a product.
 - 🧠 Understand Your Code
 - 🧪 Test Before Releasing
 - 🏗️ Build Maintainable Software
+- 🐍 Automate Repetitive Development Tasks
 - 🌐 Respect the Developer Community
 - 🤖 Use AI as a Development and Learning Tool
 - 📚 Never Stop Learning
@@ -819,6 +926,7 @@ my technical and professional skills.
 - Web application development
 - JavaScript and TypeScript development
 - Python development
+- Development automation
 - AI integration
 - Software testing and quality assurance
 - International technology projects
@@ -843,7 +951,8 @@ for early-career software developers.
 
 My goal is to grow into a versatile Software Developer
 capable of building reliable web applications,
-AI-powered systems, and interactive digital products.
+Python-powered systems, AI-powered solutions,
+and interactive digital products.
 
 I aim to gain professional experience, contribute to
 meaningful software projects, and continuously improve
@@ -870,6 +979,11 @@ challenges, mistakes, improvements, and discoveries.
 The Christmas release represents not only a new
 version of ExploreWorld, but also the progress
 made throughout my first months of programming.
+
+From learning programming fundamentals to building
+web applications, Python-powered development tools,
+automated validation systems, and AI prototypes,
+every step has contributed to my professional growth.
 
 Thank you to everyone who has supported my journey.
 
